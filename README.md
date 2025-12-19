@@ -1,1 +1,1 @@
-# superherodex
+SuperheroDex is an interactive web application that allows users to explore superheroes and villains from various comic publishers. Users can filter by publisher, alignment, and power stats, search by name, sort heroes, and view detailed profiles—all with a visually engaging, cinematic interface.
